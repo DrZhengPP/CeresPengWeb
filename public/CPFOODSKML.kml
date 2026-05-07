@@ -1,0 +1,1164 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document id="root_doc">
+<Schema name="CPFOODSKML" id="CPFOODSKML">
+	<SimpleField name="blok" type="string"></SimpleField>
+	<SimpleField name="komplek" type="string"></SimpleField>
+	<SimpleField name="divisi" type="string"></SimpleField>
+	<SimpleField name="bln_tanam" type="string"></SimpleField>
+	<SimpleField name="estate" type="string"></SimpleField>
+	<SimpleField name="psm" type="string"></SimpleField>
+	<SimpleField name="region" type="string"></SimpleField>
+	<SimpleField name="thn_tanam" type="float"></SimpleField>
+</Schema>
+<Folder><name>CPFOODSKML</name>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#CPFOODSKML">
+		<SimpleData name="blok">B1</SimpleData>
+		<SimpleData name="komplek">B</SimpleData>
+		<SimpleData name="divisi">DIV_1</SimpleData>
+		<SimpleData name="bln_tanam">Jun</SimpleData>
+		<SimpleData name="estate">S_S_Aumpai</SimpleData>
+		<SimpleData name="psm">PSM_SS_Aumpai</SimpleData>
+		<SimpleData name="region">Prachin_Buri</SimpleData>
+		<SimpleData name="thn_tanam">2015</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>101.851243658891,13.9356461454738 101.850742419448,13.9343926531712 101.848488066575,13.9349392200667 101.848689682341,13.9361414713517 101.851243658891,13.9356461454738</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#CPFOODSKML">
+		<SimpleData name="blok">B2</SimpleData>
+		<SimpleData name="komplek">B</SimpleData>
+		<SimpleData name="divisi">DIV_1</SimpleData>
+		<SimpleData name="bln_tanam">Jun</SimpleData>
+		<SimpleData name="estate">S_S_Aumpai</SimpleData>
+		<SimpleData name="psm">PSM_SS_Aumpai</SimpleData>
+		<SimpleData name="region">Prachin_Buri</SimpleData>
+		<SimpleData name="thn_tanam">2015</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>101.851289471997,13.9355726021595 101.853165659312,13.9346654104651 101.852752861459,13.9337667937432 101.850769772891,13.9343375778279 101.851289471997,13.9355726021595</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#CPFOODSKML">
+		<SimpleData name="blok">B3</SimpleData>
+		<SimpleData name="komplek">B</SimpleData>
+		<SimpleData name="divisi">DIV_1</SimpleData>
+		<SimpleData name="bln_tanam">Jun</SimpleData>
+		<SimpleData name="estate">S_S_Aumpai</SimpleData>
+		<SimpleData name="psm">PSM_SS_Aumpai</SimpleData>
+		<SimpleData name="region">Prachin_Buri</SimpleData>
+		<SimpleData name="thn_tanam">2015</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>101.852798561678,13.9336841257976 101.853868721083,13.9333339258431 101.853471880788,13.9329735459761 101.853306119615,13.9324096888637 101.85175108629,13.9328385733188 101.852328556614,13.9334523628046 101.852798561678,13.9336841257976</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#CPFOODSKML">
+		<SimpleData name="blok">B4</SimpleData>
+		<SimpleData name="komplek">B</SimpleData>
+		<SimpleData name="divisi">DIV_1</SimpleData>
+		<SimpleData name="bln_tanam">Jun</SimpleData>
+		<SimpleData name="estate">S_S_Aumpai</SimpleData>
+		<SimpleData name="psm">PSM_SS_Aumpai</SimpleData>
+		<SimpleData name="region">Prachin_Buri</SimpleData>
+		<SimpleData name="thn_tanam">2015</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>101.853305334863,13.9323458173903 101.852979196006,13.9316560782492 101.851201308322,13.9321970800572 101.851694251198,13.9327753584152 101.853305334863,13.9323458173903</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#CPFOODSKML">
+		<SimpleData name="blok">B5</SimpleData>
+		<SimpleData name="komplek">B</SimpleData>
+		<SimpleData name="divisi">DIV_1</SimpleData>
+		<SimpleData name="bln_tanam">Jun</SimpleData>
+		<SimpleData name="estate">S_S_Aumpai</SimpleData>
+		<SimpleData name="psm">PSM_SS_Aumpai</SimpleData>
+		<SimpleData name="region">Prachin_Buri</SimpleData>
+		<SimpleData name="thn_tanam">2015</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>101.853478941107,13.9312669368887 101.855023495762,13.9307469086749 101.854842784666,13.9297269382046 101.853260420655,13.9302109040243 101.853507900217,13.9305821617197 101.853478941107,13.9312669368887</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#CPFOODSKML">
+		<SimpleData name="blok">B6</SimpleData>
+		<SimpleData name="komplek">B</SimpleData>
+		<SimpleData name="divisi">DIV_1</SimpleData>
+		<SimpleData name="bln_tanam">Jun</SimpleData>
+		<SimpleData name="estate">S_S_Aumpai</SimpleData>
+		<SimpleData name="psm">PSM_SS_Aumpai</SimpleData>
+		<SimpleData name="region">Prachin_Buri</SimpleData>
+		<SimpleData name="thn_tanam">2015</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>101.853203137672,13.9301111914225 101.854842111794,13.929672191289 101.854394144146,13.9285361830255 101.852799580908,13.92920333899 101.852888810689,13.9296220809507 101.853203137672,13.9301111914225</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#CPFOODSKML">
+		<SimpleData name="blok">B7</SimpleData>
+		<SimpleData name="komplek">B</SimpleData>
+		<SimpleData name="divisi">DIV_1</SimpleData>
+		<SimpleData name="bln_tanam">Jun</SimpleData>
+		<SimpleData name="estate">S_S_Aumpai</SimpleData>
+		<SimpleData name="psm">PSM_SS_Aumpai</SimpleData>
+		<SimpleData name="region">Prachin_Buri</SimpleData>
+		<SimpleData name="thn_tanam">2015</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>101.854945094129,13.9296892353177 101.855106673583,13.9306729268153 101.856697029273,13.9300793458648 101.856201053742,13.9292547179974 101.854945094129,13.9296892353177</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#CPFOODSKML">
+		<SimpleData name="blok">B8</SimpleData>
+		<SimpleData name="komplek">B</SimpleData>
+		<SimpleData name="divisi">DIV_1</SimpleData>
+		<SimpleData name="bln_tanam">Jun</SimpleData>
+		<SimpleData name="estate">S_S_Aumpai</SimpleData>
+		<SimpleData name="psm">PSM_SS_Aumpai</SimpleData>
+		<SimpleData name="region">Prachin_Buri</SimpleData>
+		<SimpleData name="thn_tanam">2015</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>101.849074999713,13.9287085268662 101.850456667101,13.9286193489489 101.850015360696,13.9269179835463 101.84978378452,13.9278424033931 101.849074999713,13.9287085268662</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#CPFOODSKML">
+		<SimpleData name="blok">B9</SimpleData>
+		<SimpleData name="komplek">B</SimpleData>
+		<SimpleData name="divisi">DIV_1</SimpleData>
+		<SimpleData name="bln_tanam">Jun</SimpleData>
+		<SimpleData name="estate">S_S_Aumpai</SimpleData>
+		<SimpleData name="psm">PSM_SS_Aumpai</SimpleData>
+		<SimpleData name="region">Prachin_Buri</SimpleData>
+		<SimpleData name="thn_tanam">2015</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>101.852509317794,13.9291519849325 101.854367813807,13.9284308616726 101.853994263319,13.927583195782 101.850540405899,13.9285909911136 101.852248802844,13.9284797262721 101.852509317794,13.9291519849325</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#CPFOODSKML">
+		<SimpleData name="blok">B10</SimpleData>
+		<SimpleData name="komplek">B</SimpleData>
+		<SimpleData name="divisi">DIV_1</SimpleData>
+		<SimpleData name="bln_tanam">Jun</SimpleData>
+		<SimpleData name="estate">S_S_Aumpai</SimpleData>
+		<SimpleData name="psm">PSM_SS_Aumpai</SimpleData>
+		<SimpleData name="region">Prachin_Buri</SimpleData>
+		<SimpleData name="thn_tanam">2015</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>101.850557073753,13.9284265310046 101.852391994582,13.9279670029847 101.852068644524,13.9259813614136 101.850287659938,13.9262668621816 101.850127235644,13.9268984224858 101.850557073753,13.9284265310046</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#CPFOODSKML">
+		<SimpleData name="blok">B11</SimpleData>
+		<SimpleData name="komplek">B</SimpleData>
+		<SimpleData name="divisi">DIV_1</SimpleData>
+		<SimpleData name="bln_tanam">Jun</SimpleData>
+		<SimpleData name="estate">S_S_Aumpai</SimpleData>
+		<SimpleData name="psm">PSM_SS_Aumpai</SimpleData>
+		<SimpleData name="region">Prachin_Buri</SimpleData>
+		<SimpleData name="thn_tanam">2015</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>101.854464358381,13.9283869777756 101.855640446821,13.9280183530405 101.855024034874,13.9262296311912 101.853710917159,13.9265735516764 101.854464358381,13.9283869777756</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#CPFOODSKML">
+		<SimpleData name="blok">B12</SimpleData>
+		<SimpleData name="komplek">B</SimpleData>
+		<SimpleData name="divisi">DIV_1</SimpleData>
+		<SimpleData name="bln_tanam">Jun</SimpleData>
+		<SimpleData name="estate">S_S_Aumpai</SimpleData>
+		<SimpleData name="psm">PSM_SS_Aumpai</SimpleData>
+		<SimpleData name="region">Prachin_Buri</SimpleData>
+		<SimpleData name="thn_tanam">2015</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>101.853691449593,13.9265098991353 101.855005015506,13.926202476766 101.854542610964,13.9250671717911 101.852995513022,13.9253773265444 101.853691449593,13.9265098991353</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#CPFOODSKML">
+		<SimpleData name="blok">B13</SimpleData>
+		<SimpleData name="komplek">B</SimpleData>
+		<SimpleData name="divisi">DIV_1</SimpleData>
+		<SimpleData name="bln_tanam">Jun</SimpleData>
+		<SimpleData name="estate">S_S_Aumpai</SimpleData>
+		<SimpleData name="psm">PSM_SS_Aumpai</SimpleData>
+		<SimpleData name="region">Prachin_Buri</SimpleData>
+		<SimpleData name="thn_tanam">2015</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>101.852161947657,13.9259711428511 101.852475620753,13.9279295200656 101.854031181188,13.9275462598448 101.853617165693,13.926547272874 101.853007095261,13.9255597071851 101.852161947657,13.9259711428511</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#CPFOODSKML">
+		<SimpleData name="blok">B14</SimpleData>
+		<SimpleData name="komplek">B</SimpleData>
+		<SimpleData name="divisi">DIV_1</SimpleData>
+		<SimpleData name="bln_tanam">Jun</SimpleData>
+		<SimpleData name="estate">S_S_Aumpai</SimpleData>
+		<SimpleData name="psm">PSM_SS_Aumpai</SimpleData>
+		<SimpleData name="region">Prachin_Buri</SimpleData>
+		<SimpleData name="thn_tanam">2015</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>101.855002997316,13.9260382359944 101.855428367137,13.9249199012404 101.854579080026,13.9249937378911 101.855002997316,13.9260382359944</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#CPFOODSKML">
+		<SimpleData name="blok">B15</SimpleData>
+		<SimpleData name="komplek">B</SimpleData>
+		<SimpleData name="divisi">DIV_1</SimpleData>
+		<SimpleData name="bln_tanam">Jun</SimpleData>
+		<SimpleData name="estate">S_S_Aumpai</SimpleData>
+		<SimpleData name="psm">PSM_SS_Aumpai</SimpleData>
+		<SimpleData name="region">Prachin_Buri</SimpleData>
+		<SimpleData name="thn_tanam">2015</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>101.853022753207,13.9253131267139 101.854504572575,13.9250128628006 101.853652452926,13.9233345735361 101.85297391715,13.9251403083043 101.853022753207,13.9253131267139</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#CPFOODSKML">
+		<SimpleData name="blok">B16</SimpleData>
+		<SimpleData name="komplek">B</SimpleData>
+		<SimpleData name="divisi">DIV_1</SimpleData>
+		<SimpleData name="bln_tanam">Jun</SimpleData>
+		<SimpleData name="estate">S_S_Aumpai</SimpleData>
+		<SimpleData name="psm">PSM_SS_Aumpai</SimpleData>
+		<SimpleData name="region">Prachin_Buri</SimpleData>
+		<SimpleData name="thn_tanam">2015</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>101.853793246153,13.9233876788334 101.854531139727,13.9248939159354 101.855437372196,13.9248924182619 101.855869725334,13.9235823598008 101.853793246153,13.9233876788334</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#CPFOODSKML">
+		<SimpleData name="blok">B17</SimpleData>
+		<SimpleData name="komplek">B</SimpleData>
+		<SimpleData name="divisi">DIV_1</SimpleData>
+		<SimpleData name="bln_tanam">Jun</SimpleData>
+		<SimpleData name="estate">S_S_Aumpai</SimpleData>
+		<SimpleData name="psm">PSM_SS_Aumpai</SimpleData>
+		<SimpleData name="region">Prachin_Buri</SimpleData>
+		<SimpleData name="thn_tanam">2015</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>101.85317413722,13.9231850381359 101.852914907521,13.9218557050808 101.851337227069,13.9219563099595 101.851366880657,13.9228502941487 101.85317413722,13.9231850381359</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#CPFOODSKML">
+		<SimpleData name="blok">B18</SimpleData>
+		<SimpleData name="komplek">B</SimpleData>
+		<SimpleData name="divisi">DIV_1</SimpleData>
+		<SimpleData name="bln_tanam">Jun</SimpleData>
+		<SimpleData name="estate">S_S_Aumpai</SimpleData>
+		<SimpleData name="psm">PSM_SS_Aumpai</SimpleData>
+		<SimpleData name="region">Prachin_Buri</SimpleData>
+		<SimpleData name="thn_tanam">2015</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>101.853239414942,13.9231751476534 101.853661122049,13.9232797170913 101.854343011294,13.9217477171088 101.85298941424,13.921836580823 101.853239414942,13.9231751476534</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#CPFOODSKML">
+		<SimpleData name="blok">B19</SimpleData>
+		<SimpleData name="komplek">B</SimpleData>
+		<SimpleData name="divisi">DIV_1</SimpleData>
+		<SimpleData name="bln_tanam">Jun</SimpleData>
+		<SimpleData name="estate">S_S_Aumpai</SimpleData>
+		<SimpleData name="psm">PSM_SS_Aumpai</SimpleData>
+		<SimpleData name="region">Prachin_Buri</SimpleData>
+		<SimpleData name="thn_tanam">2015</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>101.85678966011,13.930014378432 101.858258452008,13.9294130893774 101.857847782413,13.9286878477459 101.856275562242,13.9292355923398 101.85678966011,13.930014378432</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#CPFOODSKML">
+		<SimpleData name="blok">B20</SimpleData>
+		<SimpleData name="komplek">B</SimpleData>
+		<SimpleData name="divisi">DIV_1</SimpleData>
+		<SimpleData name="bln_tanam">Jun</SimpleData>
+		<SimpleData name="estate">S_S_Aumpai</SimpleData>
+		<SimpleData name="psm">PSM_SS_Aumpai</SimpleData>
+		<SimpleData name="region">Prachin_Buri</SimpleData>
+		<SimpleData name="thn_tanam">2015</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>101.85795976906,13.9286774075086 101.858369877536,13.9293570265981 101.860071412238,13.9286891152579 101.859916667589,13.9282620219355 101.859474919485,13.9280481916667 101.85795976906,13.9286774075086</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#CPFOODSKML">
+		<SimpleData name="blok">B21</SimpleData>
+		<SimpleData name="komplek">B</SimpleData>
+		<SimpleData name="divisi">DIV_1</SimpleData>
+		<SimpleData name="bln_tanam">Jun</SimpleData>
+		<SimpleData name="estate">S_S_Aumpai</SimpleData>
+		<SimpleData name="psm">PSM_SS_Aumpai</SimpleData>
+		<SimpleData name="region">Prachin_Buri</SimpleData>
+		<SimpleData name="thn_tanam">2015</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>101.857744351569,13.9286343070472 101.857360695585,13.9273776481439 101.855815982409,13.9279481388053 101.856283669679,13.9291351135272 101.857744351569,13.9286343070472</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#CPFOODSKML">
+		<SimpleData name="blok">B24</SimpleData>
+		<SimpleData name="komplek">B</SimpleData>
+		<SimpleData name="divisi">DIV_1</SimpleData>
+		<SimpleData name="bln_tanam">Jun</SimpleData>
+		<SimpleData name="estate">S_S_Aumpai</SimpleData>
+		<SimpleData name="psm">PSM_SS_Aumpai</SimpleData>
+		<SimpleData name="region">Prachin_Buri</SimpleData>
+		<SimpleData name="thn_tanam">2015</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>101.855798428851,13.9278954781288 101.857360695585,13.927316210688 101.857009624409,13.926061131233 101.855718109466,13.9264496378703 101.855098991127,13.9262470040036 101.855798428851,13.9278954781288</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#CPFOODSKML">
+		<SimpleData name="blok">B26</SimpleData>
+		<SimpleData name="komplek">B</SimpleData>
+		<SimpleData name="divisi">DIV_1</SimpleData>
+		<SimpleData name="bln_tanam">Jun</SimpleData>
+		<SimpleData name="estate">S_S_Aumpai</SimpleData>
+		<SimpleData name="psm">PSM_SS_Aumpai</SimpleData>
+		<SimpleData name="region">Prachin_Buri</SimpleData>
+		<SimpleData name="thn_tanam">2015</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>101.863930012765,13.933234004619 101.862722588645,13.9307842572768 101.862219940144,13.9309361794121 101.862893982513,13.9333191982324 101.863930012765,13.933234004619</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#CPFOODSKML">
+		<SimpleData name="blok">B27</SimpleData>
+		<SimpleData name="komplek">B</SimpleData>
+		<SimpleData name="divisi">DIV_1</SimpleData>
+		<SimpleData name="bln_tanam">Jun</SimpleData>
+		<SimpleData name="estate">S_S_Aumpai</SimpleData>
+		<SimpleData name="psm">PSM_SS_Aumpai</SimpleData>
+		<SimpleData name="region">Prachin_Buri</SimpleData>
+		<SimpleData name="thn_tanam">2015</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>101.866056879699,13.9329625762891 101.865359738406,13.9317388109052 101.863599905478,13.9322249315877 101.864018140777,13.9328040581897 101.8647590607,13.9330326083653 101.866056879699,13.9329625762891</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#CPFOODSKML">
+		<SimpleData name="blok">B28</SimpleData>
+		<SimpleData name="komplek">B</SimpleData>
+		<SimpleData name="divisi">DIV_1</SimpleData>
+		<SimpleData name="bln_tanam">Jun</SimpleData>
+		<SimpleData name="estate">S_S_Aumpai</SimpleData>
+		<SimpleData name="psm">PSM_SS_Aumpai</SimpleData>
+		<SimpleData name="region">Prachin_Buri</SimpleData>
+		<SimpleData name="thn_tanam">2015</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>101.863616788654,13.9320787211774 101.865218488148,13.9316492162115 101.86442816528,13.9304447946504 101.863041665885,13.9308991396618 101.863616788654,13.9320787211774</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#CPFOODSKML">
+		<SimpleData name="blok">B29</SimpleData>
+		<SimpleData name="komplek">B</SimpleData>
+		<SimpleData name="divisi">DIV_1</SimpleData>
+		<SimpleData name="bln_tanam">Jun</SimpleData>
+		<SimpleData name="estate">S_S_Aumpai</SimpleData>
+		<SimpleData name="psm">PSM_SS_Aumpai</SimpleData>
+		<SimpleData name="region">Prachin_Buri</SimpleData>
+		<SimpleData name="thn_tanam">2015</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>101.862739247538,13.9306197979823 101.861476142,13.9281980712361 101.861357374199,13.9299333604457 101.862739247538,13.9306197979823</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#CPFOODSKML">
+		<SimpleData name="blok">B30</SimpleData>
+		<SimpleData name="komplek">B</SimpleData>
+		<SimpleData name="divisi">DIV_1</SimpleData>
+		<SimpleData name="bln_tanam">Jun</SimpleData>
+		<SimpleData name="estate">S_S_Aumpai</SimpleData>
+		<SimpleData name="psm">PSM_SS_Aumpai</SimpleData>
+		<SimpleData name="region">Prachin_Buri</SimpleData>
+		<SimpleData name="thn_tanam">2015</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>101.862993833023,13.9308084447688 101.864343528321,13.930400161794 101.86388489407,13.9295751153571 101.862555347003,13.930101792883 101.862993833023,13.9308084447688</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#CPFOODSKML">
+		<SimpleData name="blok">B31</SimpleData>
+		<SimpleData name="komplek">B</SimpleData>
+		<SimpleData name="divisi">DIV_1</SimpleData>
+		<SimpleData name="bln_tanam">Jun</SimpleData>
+		<SimpleData name="estate">S_S_Aumpai</SimpleData>
+		<SimpleData name="psm">PSM_SS_Aumpai</SimpleData>
+		<SimpleData name="region">Prachin_Buri</SimpleData>
+		<SimpleData name="thn_tanam">2015</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>101.862506502503,13.9299289780013 101.863818828155,13.9295211380517 101.863075790993,13.9283617818623 101.861894588274,13.9287954529304 101.862506502503,13.9299289780013</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#CPFOODSKML">
+		<SimpleData name="blok">B32</SimpleData>
+		<SimpleData name="komplek">B</SimpleData>
+		<SimpleData name="divisi">DIV_1</SimpleData>
+		<SimpleData name="bln_tanam">Jun</SimpleData>
+		<SimpleData name="estate">S_S_Aumpai</SimpleData>
+		<SimpleData name="psm">PSM_SS_Aumpai</SimpleData>
+		<SimpleData name="region">Prachin_Buri</SimpleData>
+		<SimpleData name="thn_tanam">2015</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>101.861363144567,13.9281263931045 101.861186793479,13.9274622851488 101.860282802131,13.9276462950478 101.860066356926,13.9282785152307 101.86015469984,13.9286242565542 101.861363144567,13.9281263931045</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#CPFOODSKML">
+		<SimpleData name="blok">B33</SimpleData>
+		<SimpleData name="komplek">B</SimpleData>
+		<SimpleData name="divisi">DIV_1</SimpleData>
+		<SimpleData name="bln_tanam">Jun</SimpleData>
+		<SimpleData name="estate">S_S_Aumpai</SimpleData>
+		<SimpleData name="psm">PSM_SS_Aumpai</SimpleData>
+		<SimpleData name="region">Prachin_Buri</SimpleData>
+		<SimpleData name="thn_tanam">2015</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>101.861892789652,13.9286494620462 101.863019179597,13.9283168188106 101.862142110433,13.9268943873313 101.861326466437,13.9274241409001 101.861531179603,13.9281152926406 101.861892789652,13.9286494620462</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#CPFOODSKML">
+		<SimpleData name="blok">A1</SimpleData>
+		<SimpleData name="komplek">A</SimpleData>
+		<SimpleData name="divisi">DIV_1</SimpleData>
+		<SimpleData name="bln_tanam">Jun</SimpleData>
+		<SimpleData name="estate">S_S_Aumpai</SimpleData>
+		<SimpleData name="psm">PSM_SS_Aumpai</SimpleData>
+		<SimpleData name="region">Prachin_Buri</SimpleData>
+		<SimpleData name="thn_tanam">2015</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>101.866349135101,13.9233315000251 101.867344599868,13.9229912573723 101.865561224386,13.9192889470544 101.865686362503,13.9211034953322 101.866349135101,13.9233315000251</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#CPFOODSKML">
+		<SimpleData name="blok">A2</SimpleData>
+		<SimpleData name="komplek">A</SimpleData>
+		<SimpleData name="divisi">DIV_1</SimpleData>
+		<SimpleData name="bln_tanam">Jun</SimpleData>
+		<SimpleData name="estate">S_S_Aumpai</SimpleData>
+		<SimpleData name="psm">PSM_SS_Aumpai</SimpleData>
+		<SimpleData name="region">Prachin_Buri</SimpleData>
+		<SimpleData name="thn_tanam">2015</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>101.866105031813,13.920204248677 101.866795827217,13.9216744874727 101.868005906716,13.921313466263 101.866738880635,13.9200872820964 101.866105031813,13.920204248677</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#CPFOODSKML">
+		<SimpleData name="blok">A3</SimpleData>
+		<SimpleData name="komplek">A</SimpleData>
+		<SimpleData name="divisi">DIV_1</SimpleData>
+		<SimpleData name="bln_tanam">Jun</SimpleData>
+		<SimpleData name="estate">S_S_Aumpai</SimpleData>
+		<SimpleData name="psm">PSM_SS_Aumpai</SimpleData>
+		<SimpleData name="region">Prachin_Buri</SimpleData>
+		<SimpleData name="thn_tanam">2015</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>101.86806274205,13.9213766770916 101.866880573505,13.9217282444199 101.867227326256,13.9225728549084 101.868474886586,13.9222205151759 101.868062296019,13.9220976135703 101.86806274205,13.9213766770916</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#CPFOODSKML">
+		<SimpleData name="blok">A4</SimpleData>
+		<SimpleData name="komplek">A</SimpleData>
+		<SimpleData name="divisi">DIV_1</SimpleData>
+		<SimpleData name="bln_tanam">Jun</SimpleData>
+		<SimpleData name="estate">S_S_Aumpai</SimpleData>
+		<SimpleData name="psm">PSM_SS_Aumpai</SimpleData>
+		<SimpleData name="region">Prachin_Buri</SimpleData>
+		<SimpleData name="thn_tanam">2015</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>101.867421018767,13.923127243487 101.865589112283,13.9238241065487 101.86582590735,13.9248434017581 101.867899680811,13.9240615563065 101.867421018767,13.923127243487</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#CPFOODSKML">
+		<SimpleData name="blok">A5</SimpleData>
+		<SimpleData name="komplek">A</SimpleData>
+		<SimpleData name="divisi">DIV_1</SimpleData>
+		<SimpleData name="bln_tanam">Jun</SimpleData>
+		<SimpleData name="estate">S_S_Aumpai</SimpleData>
+		<SimpleData name="psm">PSM_SS_Aumpai</SimpleData>
+		<SimpleData name="region">Prachin_Buri</SimpleData>
+		<SimpleData name="thn_tanam">2015</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>101.868337272433,13.9254526365419 101.867946725185,13.9240883794808 101.865966252765,13.9248600016897 101.866998762447,13.9267642496798 101.868377011549,13.9264012420343 101.867879770939,13.9254762760049 101.868337272433,13.9254526365419</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#CPFOODSKML">
+		<SimpleData name="blok">A6</SimpleData>
+		<SimpleData name="komplek">A</SimpleData>
+		<SimpleData name="divisi">DIV_1</SimpleData>
+		<SimpleData name="bln_tanam">Jun</SimpleData>
+		<SimpleData name="estate">S_S_Aumpai</SimpleData>
+		<SimpleData name="psm">PSM_SS_Aumpai</SimpleData>
+		<SimpleData name="region">Prachin_Buri</SimpleData>
+		<SimpleData name="thn_tanam">2015</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>101.867358891835,13.9226351861971 101.868002209962,13.9240420975663 101.870066286407,13.9232329732645 101.869737641778,13.9223425270758 101.868559295507,13.9222468982778 101.867358891835,13.9226351861971</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#CPFOODSKML">
+		<SimpleData name="blok">A7</SimpleData>
+		<SimpleData name="komplek">A</SimpleData>
+		<SimpleData name="divisi">DIV_1</SimpleData>
+		<SimpleData name="bln_tanam">Jun</SimpleData>
+		<SimpleData name="estate">S_S_Aumpai</SimpleData>
+		<SimpleData name="psm">PSM_SS_Aumpai</SimpleData>
+		<SimpleData name="region">Prachin_Buri</SimpleData>
+		<SimpleData name="thn_tanam">2015</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>101.868059383966,13.9241326814078 101.868421232027,13.9254425219409 101.870513130761,13.925372245328 101.870104102193,13.9232690304477 101.868059383966,13.9241326814078</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#CPFOODSKML">
+		<SimpleData name="blok">A8</SimpleData>
+		<SimpleData name="komplek">A</SimpleData>
+		<SimpleData name="divisi">DIV_1</SimpleData>
+		<SimpleData name="bln_tanam">Jun</SimpleData>
+		<SimpleData name="estate">S_S_Aumpai</SimpleData>
+		<SimpleData name="psm">PSM_SS_Aumpai</SimpleData>
+		<SimpleData name="region">Prachin_Buri</SimpleData>
+		<SimpleData name="thn_tanam">2015</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>101.863933328768,13.9244093778572 101.863924324786,13.9244368609547 101.863614927366,13.9251066781297 101.863677048268,13.9255987376875 101.861646576387,13.9261062705259 101.862132656556,13.926885372698 101.864361557714,13.9258005795132 101.863933328768,13.9244093778572</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#CPFOODSKML">
+		<SimpleData name="blok">A9</SimpleData>
+		<SimpleData name="komplek">A</SimpleData>
+		<SimpleData name="divisi">DIV_1</SimpleData>
+		<SimpleData name="bln_tanam">Jun</SimpleData>
+		<SimpleData name="estate">S_S_Aumpai</SimpleData>
+		<SimpleData name="psm">PSM_SS_Aumpai</SimpleData>
+		<SimpleData name="region">Prachin_Buri</SimpleData>
+		<SimpleData name="thn_tanam">2015</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>101.862338168843,13.9268829570959 101.863111582659,13.9282336005932 101.865185848066,13.9274882685215 101.864399710756,13.9258640109038 101.862338168843,13.9268829570959</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#CPFOODSKML">
+		<SimpleData name="blok">A10</SimpleData>
+		<SimpleData name="komplek">A</SimpleData>
+		<SimpleData name="divisi">DIV_1</SimpleData>
+		<SimpleData name="bln_tanam">Jun</SimpleData>
+		<SimpleData name="estate">S_S_Aumpai</SimpleData>
+		<SimpleData name="psm">PSM_SS_Aumpai</SimpleData>
+		<SimpleData name="region">Prachin_Buri</SimpleData>
+		<SimpleData name="thn_tanam">2015</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>101.865514269228,13.9238158613723 101.864026854767,13.9244174037952 101.864387894633,13.9256633837044 101.865828720765,13.9250715117967 101.865514269228,13.9238158613723</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#CPFOODSKML">
+		<SimpleData name="blok">A11</SimpleData>
+		<SimpleData name="komplek">A</SimpleData>
+		<SimpleData name="divisi">DIV_1</SimpleData>
+		<SimpleData name="bln_tanam">Jun</SimpleData>
+		<SimpleData name="estate">S_S_Aumpai</SimpleData>
+		<SimpleData name="psm">PSM_SS_Aumpai</SimpleData>
+		<SimpleData name="region">Prachin_Buri</SimpleData>
+		<SimpleData name="thn_tanam">2015</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>101.864463750732,13.9257537488268 101.865240546457,13.9273781161552 101.86694305169,13.9267922827375 101.86598741142,13.92506051864 101.864463750732,13.9257537488268</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#CPFOODSKML">
+		<SimpleData name="blok">A12</SimpleData>
+		<SimpleData name="komplek">A</SimpleData>
+		<SimpleData name="divisi">DIV_1</SimpleData>
+		<SimpleData name="bln_tanam">Jun</SimpleData>
+		<SimpleData name="estate">S_S_Aumpai</SimpleData>
+		<SimpleData name="psm">PSM_SS_Aumpai</SimpleData>
+		<SimpleData name="region">Prachin_Buri</SimpleData>
+		<SimpleData name="thn_tanam">2015</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>101.865233118077,13.9275333409498 101.863223905753,13.9282505312782 101.863920797817,13.9294560584433 101.86587464287,13.9287942669455 101.865233118077,13.9275333409498</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#CPFOODSKML">
+		<SimpleData name="blok">A13</SimpleData>
+		<SimpleData name="komplek">A</SimpleData>
+		<SimpleData name="divisi">DIV_1</SimpleData>
+		<SimpleData name="bln_tanam">Jun</SimpleData>
+		<SimpleData name="estate">S_S_Aumpai</SimpleData>
+		<SimpleData name="psm">PSM_SS_Aumpai</SimpleData>
+		<SimpleData name="region">Prachin_Buri</SimpleData>
+		<SimpleData name="thn_tanam">2015</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>101.864454614661,13.9303167231949 101.866325290947,13.9297289113183 101.865959166794,13.9288297749324 101.864052254638,13.9295092664989 101.864454614661,13.9303167231949</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#CPFOODSKML">
+		<SimpleData name="blok">A14</SimpleData>
+		<SimpleData name="komplek">A</SimpleData>
+		<SimpleData name="divisi">DIV_1</SimpleData>
+		<SimpleData name="bln_tanam">Jun</SimpleData>
+		<SimpleData name="estate">S_S_Aumpai</SimpleData>
+		<SimpleData name="psm">PSM_SS_Aumpai</SimpleData>
+		<SimpleData name="region">Prachin_Buri</SimpleData>
+		<SimpleData name="thn_tanam">2015</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>101.865315840842,13.9274228588101 101.866032547992,13.9287194024935 101.867575691065,13.9280898104505 101.866980867781,13.926828340379 101.865315840842,13.9274228588101</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#CPFOODSKML">
+		<SimpleData name="blok">A15</SimpleData>
+		<SimpleData name="komplek">A</SimpleData>
+		<SimpleData name="divisi">DIV_1</SimpleData>
+		<SimpleData name="bln_tanam">Jun</SimpleData>
+		<SimpleData name="estate">S_S_Aumpai</SimpleData>
+		<SimpleData name="psm">PSM_SS_Aumpai</SimpleData>
+		<SimpleData name="region">Prachin_Buri</SimpleData>
+		<SimpleData name="thn_tanam">2015</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>101.86758615886,13.9281809442869 101.866071152392,13.9288193310156 101.866473742294,13.9296450320755 101.867413408141,13.9293236927754 101.867443790893,13.9287575408017 101.867730448658,13.9285168962177 101.86758615886,13.9281809442869</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#CPFOODSKML">
+		<SimpleData name="blok">A16</SimpleData>
+		<SimpleData name="komplek">A</SimpleData>
+		<SimpleData name="divisi">DIV_1</SimpleData>
+		<SimpleData name="bln_tanam">Jun</SimpleData>
+		<SimpleData name="estate">S_S_Aumpai</SimpleData>
+		<SimpleData name="psm">PSM_SS_Aumpai</SimpleData>
+		<SimpleData name="region">Prachin_Buri</SimpleData>
+		<SimpleData name="thn_tanam">2015</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>101.867092964892,13.9268270205746 101.867678109348,13.9280612271206 101.869046120978,13.9276253294585 101.868452418641,13.926455108045 101.867092964892,13.9268270205746</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#CPFOODSKML">
+		<SimpleData name="blok">A17</SimpleData>
+		<SimpleData name="komplek">A</SimpleData>
+		<SimpleData name="divisi">DIV_1</SimpleData>
+		<SimpleData name="bln_tanam">Jun</SimpleData>
+		<SimpleData name="estate">S_S_Aumpai</SimpleData>
+		<SimpleData name="psm">PSM_SS_Aumpai</SimpleData>
+		<SimpleData name="region">Prachin_Buri</SimpleData>
+		<SimpleData name="thn_tanam">2015</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>101.869112187195,13.9276793052206 101.867734721356,13.9281061889268 101.86780461734,13.9284703941043 101.86868328002,13.9285056719778 101.869004947214,13.9288304071772 101.869517489203,13.9287239844723 101.869112187195,13.9276793052206</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#CPFOODSKML">
+		<SimpleData name="blok">A18</SimpleData>
+		<SimpleData name="komplek">A</SimpleData>
+		<SimpleData name="divisi">DIV_1</SimpleData>
+		<SimpleData name="bln_tanam">Jun</SimpleData>
+		<SimpleData name="estate">S_S_Aumpai</SimpleData>
+		<SimpleData name="psm">PSM_SS_Aumpai</SimpleData>
+		<SimpleData name="region">Prachin_Buri</SimpleData>
+		<SimpleData name="thn_tanam">2015</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>101.865367391418,13.9316018349444 101.866894462052,13.9311823241772 101.866391244778,13.9297737634248 101.864605205388,13.9304062086355 101.865367391418,13.9316018349444</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#CPFOODSKML">
+		<SimpleData name="blok">A19</SimpleData>
+		<SimpleData name="komplek">A</SimpleData>
+		<SimpleData name="divisi">DIV_1</SimpleData>
+		<SimpleData name="bln_tanam">Jun</SimpleData>
+		<SimpleData name="estate">S_S_Aumpai</SimpleData>
+		<SimpleData name="psm">PSM_SS_Aumpai</SimpleData>
+		<SimpleData name="region">Prachin_Buri</SimpleData>
+		<SimpleData name="thn_tanam">2015</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>101.867173020459,13.9310421578669 101.868829849642,13.930538976605 101.868703338085,13.9301298107801 101.867907503895,13.9299931756081 101.867414647137,13.9294240610161 101.866502892954,13.9297359460482 101.867173020459,13.9310421578669</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#CPFOODSKML">
+		<SimpleData name="blok">A20</SimpleData>
+		<SimpleData name="komplek">A</SimpleData>
+		<SimpleData name="divisi">DIV_1</SimpleData>
+		<SimpleData name="bln_tanam">Jun</SimpleData>
+		<SimpleData name="estate">S_S_Aumpai</SimpleData>
+		<SimpleData name="psm">PSM_SS_Aumpai</SimpleData>
+		<SimpleData name="region">Prachin_Buri</SimpleData>
+		<SimpleData name="thn_tanam">2015</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>101.867240439206,13.9312056266487 101.867856780097,13.9326949826339 101.869655095229,13.9322996353282 101.868821409693,13.9306120816726 101.867240439206,13.9312056266487</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#CPFOODSKML">
+		<SimpleData name="blok">A21</SimpleData>
+		<SimpleData name="komplek">A</SimpleData>
+		<SimpleData name="divisi">DIV_1</SimpleData>
+		<SimpleData name="bln_tanam">Jun</SimpleData>
+		<SimpleData name="estate">S_S_Aumpai</SimpleData>
+		<SimpleData name="psm">PSM_SS_Aumpai</SimpleData>
+		<SimpleData name="region">Prachin_Buri</SimpleData>
+		<SimpleData name="thn_tanam">2015</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>101.869071351914,13.9289117559994 101.869055273676,13.9298792697032 101.868871711279,13.9301460781526 101.869053032678,13.9304542152111 101.870167591893,13.9299209132752 101.869565098333,13.9287964289502 101.869071351914,13.9289117559994</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#CPFOODSKML">
+		<SimpleData name="blok">A22</SimpleData>
+		<SimpleData name="komplek">A</SimpleData>
+		<SimpleData name="divisi">DIV_1</SimpleData>
+		<SimpleData name="bln_tanam">Jun</SimpleData>
+		<SimpleData name="estate">S_S_Aumpai</SimpleData>
+		<SimpleData name="psm">PSM_SS_Aumpai</SimpleData>
+		<SimpleData name="region">Prachin_Buri</SimpleData>
+		<SimpleData name="thn_tanam">2015</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>101.869017018958,13.9305641480262 101.869774281287,13.9321157163658 101.871503810441,13.9314473971775 101.870549128407,13.9297977810619 101.869017018958,13.9305641480262</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#CPFOODSKML">
+		<SimpleData name="blok">A23</SimpleData>
+		<SimpleData name="komplek">A</SimpleData>
+		<SimpleData name="divisi">DIV_1</SimpleData>
+		<SimpleData name="bln_tanam">Jun</SimpleData>
+		<SimpleData name="estate">S_S_Aumpai</SimpleData>
+		<SimpleData name="psm">PSM_SS_Aumpai</SimpleData>
+		<SimpleData name="region">Prachin_Buri</SimpleData>
+		<SimpleData name="thn_tanam">2015</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>101.870533697846,13.9293051757459 101.871519673248,13.9312190680184 101.873256498482,13.9303863902919 101.871601765557,13.9287906682724 101.870533697846,13.9293051757459</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#CPFOODSKML">
+		<SimpleData name="blok">A30</SimpleData>
+		<SimpleData name="komplek">A</SimpleData>
+		<SimpleData name="divisi">DIV_1</SimpleData>
+		<SimpleData name="bln_tanam">Jun</SimpleData>
+		<SimpleData name="estate">S_S_Aumpai</SimpleData>
+		<SimpleData name="psm">PSM_SS_Aumpai</SimpleData>
+		<SimpleData name="region">Prachin_Buri</SimpleData>
+		<SimpleData name="thn_tanam">2015</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>101.871613652982,13.9312635878573 101.872029106437,13.9323720195035 101.873682088666,13.931558578051 101.873266968746,13.9304775234192 101.871613652982,13.9312635878573</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#CPFOODSKML">
+		<SimpleData name="blok">A31</SimpleData>
+		<SimpleData name="komplek">A</SimpleData>
+		<SimpleData name="divisi">DIV_1</SimpleData>
+		<SimpleData name="bln_tanam">Jun</SimpleData>
+		<SimpleData name="estate">S_S_Aumpai</SimpleData>
+		<SimpleData name="psm">PSM_SS_Aumpai</SimpleData>
+		<SimpleData name="region">Prachin_Buri</SimpleData>
+		<SimpleData name="thn_tanam">2015</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>101.873720471031,13.9316402559467 101.872151111567,13.9324162083655 101.872346182343,13.9330800809037 101.872774204243,13.9329381445901 101.873720471031,13.9316402559467</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#CPFOODSKML">
+		<SimpleData name="blok">A28</SimpleData>
+		<SimpleData name="komplek">A</SimpleData>
+		<SimpleData name="divisi">DIV_1</SimpleData>
+		<SimpleData name="bln_tanam">Jun</SimpleData>
+		<SimpleData name="estate">S_S_Aumpai</SimpleData>
+		<SimpleData name="psm">PSM_SS_Aumpai</SimpleData>
+		<SimpleData name="region">Prachin_Buri</SimpleData>
+		<SimpleData name="thn_tanam">2015</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>101.871523508927,13.9315292959539 101.869840349123,13.9321696916341 101.870205141714,13.9329593257282 101.871917345654,13.932400715135 101.871523508927,13.9315292959539</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#CPFOODSKML">
+		<SimpleData name="blok">A29</SimpleData>
+		<SimpleData name="komplek">A</SimpleData>
+		<SimpleData name="divisi">DIV_1</SimpleData>
+		<SimpleData name="bln_tanam">Jun</SimpleData>
+		<SimpleData name="estate">S_S_Aumpai</SimpleData>
+		<SimpleData name="psm">PSM_SS_Aumpai</SimpleData>
+		<SimpleData name="region">Prachin_Buri</SimpleData>
+		<SimpleData name="thn_tanam">2015</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>101.871983639649,13.9324729384011 101.870271209908,13.9330133008106 101.870455919658,13.933595166715 101.872196603341,13.9330727202838 101.871983639649,13.9324729384011</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#CPFOODSKML">
+		<SimpleData name="blok">A24</SimpleData>
+		<SimpleData name="komplek">A</SimpleData>
+		<SimpleData name="divisi">DIV_1</SimpleData>
+		<SimpleData name="bln_tanam">Jun</SimpleData>
+		<SimpleData name="estate">S_S_Aumpai</SimpleData>
+		<SimpleData name="psm">PSM_SS_Aumpai</SimpleData>
+		<SimpleData name="region">Prachin_Buri</SimpleData>
+		<SimpleData name="thn_tanam">2015</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>101.867035487167,13.9312536690559 101.865518658806,13.9317460659773 101.866159863413,13.9329796151242 101.867717894703,13.9327970016876 101.867035487167,13.9312536690559</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#CPFOODSKML">
+		<SimpleData name="blok">A25</SimpleData>
+		<SimpleData name="komplek">A</SimpleData>
+		<SimpleData name="divisi">DIV_1</SimpleData>
+		<SimpleData name="bln_tanam">Jun</SimpleData>
+		<SimpleData name="estate">S_S_Aumpai</SimpleData>
+		<SimpleData name="psm">PSM_SS_Aumpai</SimpleData>
+		<SimpleData name="region">Prachin_Buri</SimpleData>
+		<SimpleData name="thn_tanam">2015</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>101.868004354441,13.9340529740536 101.868150015942,13.9352558505418 101.868990886354,13.9352550652226 101.868412346263,13.9338017722337 101.868004354441,13.9340529740536</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#CPFOODSKML">
+		<SimpleData name="blok">A26</SimpleData>
+		<SimpleData name="komplek">A</SimpleData>
+		<SimpleData name="divisi">DIV_1</SimpleData>
+		<SimpleData name="bln_tanam">Jun</SimpleData>
+		<SimpleData name="estate">S_S_Aumpai</SimpleData>
+		<SimpleData name="psm">PSM_SS_Aumpai</SimpleData>
+		<SimpleData name="region">Prachin_Buri</SimpleData>
+		<SimpleData name="thn_tanam">2015</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>101.868016151658,13.9327387334447 101.868439131503,13.9337010738468 101.870131536274,13.9330514505475 101.869804786716,13.9323161219883 101.868016151658,13.9327387334447</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#CPFOODSKML">
+		<SimpleData name="blok">A27</SimpleData>
+		<SimpleData name="komplek">A</SimpleData>
+		<SimpleData name="divisi">DIV_1</SimpleData>
+		<SimpleData name="bln_tanam">Jun</SimpleData>
+		<SimpleData name="estate">S_S_Aumpai</SimpleData>
+		<SimpleData name="psm">PSM_SS_Aumpai</SimpleData>
+		<SimpleData name="region">Prachin_Buri</SimpleData>
+		<SimpleData name="thn_tanam">2015</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>101.870169692303,13.9331148804671 101.868523995729,13.9337639536302 101.869083627331,13.9351992177603 101.869699392938,13.9351280780648 101.869588384349,13.933705778727 101.870323895634,13.9334963410705 101.870169692303,13.9331148804671</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#CPFOODSKML">
+		<SimpleData name="blok">A32</SimpleData>
+		<SimpleData name="komplek">A</SimpleData>
+		<SimpleData name="divisi">DIV_1</SimpleData>
+		<SimpleData name="bln_tanam">Jun</SimpleData>
+		<SimpleData name="estate">S_S_Aumpai</SimpleData>
+		<SimpleData name="psm">PSM_SS_Aumpai</SimpleData>
+		<SimpleData name="region">Prachin_Buri</SimpleData>
+		<SimpleData name="thn_tanam">2015</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>101.870596300992,13.9252982594587 101.871118417785,13.9259674054991 101.872575985409,13.925220162392 101.872025617727,13.9245331017006 101.870596300992,13.9252982594587</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#CPFOODSKML">
+		<SimpleData name="blok">A33</SimpleData>
+		<SimpleData name="komplek">A</SimpleData>
+		<SimpleData name="divisi">DIV_1</SimpleData>
+		<SimpleData name="bln_tanam">Jun</SimpleData>
+		<SimpleData name="estate">S_S_Aumpai</SimpleData>
+		<SimpleData name="psm">PSM_SS_Aumpai</SimpleData>
+		<SimpleData name="region">Prachin_Buri</SimpleData>
+		<SimpleData name="thn_tanam">2015</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>101.871110091202,13.9260496348576 101.871409709715,13.9268582881915 101.873094519899,13.9263547547876 101.872606491079,13.9254205674705 101.871110091202,13.9260496348576</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#CPFOODSKML">
+		<SimpleData name="blok">A34</SimpleData>
+		<SimpleData name="komplek">A</SimpleData>
+		<SimpleData name="divisi">DIV_1</SimpleData>
+		<SimpleData name="bln_tanam">Jun</SimpleData>
+		<SimpleData name="estate">S_S_Aumpai</SimpleData>
+		<SimpleData name="psm">PSM_SS_Aumpai</SimpleData>
+		<SimpleData name="region">Prachin_Buri</SimpleData>
+		<SimpleData name="thn_tanam">2015</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>101.87317983332,13.9264541306188 101.871374148483,13.9270047184836 101.871970573423,13.9283939140035 101.873784704527,13.9277702150198 101.87317983332,13.9264541306188</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#CPFOODSKML">
+		<SimpleData name="blok">A35</SimpleData>
+		<SimpleData name="komplek">A</SimpleData>
+		<SimpleData name="divisi">DIV_1</SimpleData>
+		<SimpleData name="bln_tanam">Jun</SimpleData>
+		<SimpleData name="estate">S_S_Aumpai</SimpleData>
+		<SimpleData name="psm">PSM_SS_Aumpai</SimpleData>
+		<SimpleData name="region">Prachin_Buri</SimpleData>
+		<SimpleData name="thn_tanam">2015</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>101.873328279487,13.9263702480509 101.873847949771,13.9275960808968 101.874314003684,13.9275084489312 101.875076127803,13.9264317493577 101.874946222516,13.9257488585254 101.873328279487,13.9263702480509</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#CPFOODSKML">
+		<SimpleData name="blok">A36</SimpleData>
+		<SimpleData name="komplek">A</SimpleData>
+		<SimpleData name="divisi">DIV_1</SimpleData>
+		<SimpleData name="bln_tanam">Jun</SimpleData>
+		<SimpleData name="estate">S_S_Aumpai</SimpleData>
+		<SimpleData name="psm">PSM_SS_Aumpai</SimpleData>
+		<SimpleData name="region">Prachin_Buri</SimpleData>
+		<SimpleData name="thn_tanam">2015</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>101.87604133546,13.9266667443139 101.876449495823,13.9256763531643 101.876359776394,13.9252211303433 101.875001818807,13.9257116995389 101.875271618491,13.9263746872672 101.87604133546,13.9266667443139</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#CPFOODSKML">
+		<SimpleData name="blok">A37</SimpleData>
+		<SimpleData name="komplek">A</SimpleData>
+		<SimpleData name="divisi">DIV_1</SimpleData>
+		<SimpleData name="bln_tanam">Jun</SimpleData>
+		<SimpleData name="estate">S_S_Aumpai</SimpleData>
+		<SimpleData name="psm">PSM_SS_Aumpai</SimpleData>
+		<SimpleData name="region">Prachin_Buri</SimpleData>
+		<SimpleData name="thn_tanam">2015</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>101.874842564845,13.9256770769388 101.87448181054,13.9244584963583 101.872670075408,13.9252738066169 101.873242401859,13.9262252505723 101.874842564845,13.9256770769388</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#CPFOODSKML">
+		<SimpleData name="blok">A38</SimpleData>
+		<SimpleData name="komplek">A</SimpleData>
+		<SimpleData name="divisi">DIV_1</SimpleData>
+		<SimpleData name="bln_tanam">Jun</SimpleData>
+		<SimpleData name="estate">S_S_Aumpai</SimpleData>
+		<SimpleData name="psm">PSM_SS_Aumpai</SimpleData>
+		<SimpleData name="region">Prachin_Buri</SimpleData>
+		<SimpleData name="thn_tanam">2015</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>101.874649501865,13.9244200144637 101.874943625813,13.9255389989862 101.876312279319,13.9251578117618 101.875969524013,13.9238842681175 101.874649501865,13.9244200144637</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#CPFOODSKML">
+		<SimpleData name="blok">A39</SimpleData>
+		<SimpleData name="komplek">A</SimpleData>
+		<SimpleData name="divisi">DIV_1</SimpleData>
+		<SimpleData name="bln_tanam">Jun</SimpleData>
+		<SimpleData name="estate">S_S_Aumpai</SimpleData>
+		<SimpleData name="psm">PSM_SS_Aumpai</SimpleData>
+		<SimpleData name="region">Prachin_Buri</SimpleData>
+		<SimpleData name="thn_tanam">2015</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>101.874433862625,13.9243586799463 101.874446450296,13.9238657454716 101.873291971104,13.9241896407129 101.872871839552,13.924212848178 101.872695462431,13.9235487541447 101.871875687579,13.923740935258 101.872677950226,13.9251550799267 101.874433862625,13.9243586799463</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#CPFOODSKML">
+		<SimpleData name="blok">A40</SimpleData>
+		<SimpleData name="komplek">A</SimpleData>
+		<SimpleData name="divisi">DIV_1</SimpleData>
+		<SimpleData name="bln_tanam">Jun</SimpleData>
+		<SimpleData name="estate">S_S_Aumpai</SimpleData>
+		<SimpleData name="psm">PSM_SS_Aumpai</SimpleData>
+		<SimpleData name="region">Prachin_Buri</SimpleData>
+		<SimpleData name="thn_tanam">2015</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>101.871930513216,13.9243973379606 101.87131968933,13.9225976538828 101.870101961094,13.9230956674452 101.870585832399,13.9252071259355 101.871930513216,13.9243973379606</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#CPFOODSKML">
+		<SimpleData name="blok">A41</SimpleData>
+		<SimpleData name="komplek">A</SimpleData>
+		<SimpleData name="divisi">DIV_1</SimpleData>
+		<SimpleData name="bln_tanam">Jun</SimpleData>
+		<SimpleData name="estate">S_S_Aumpai</SimpleData>
+		<SimpleData name="psm">PSM_SS_Aumpai</SimpleData>
+		<SimpleData name="region">Prachin_Buri</SimpleData>
+		<SimpleData name="thn_tanam">2015</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>101.872806859857,13.9227352549705 101.871451030101,13.9226417340271 101.87177158058,13.9236326545771 101.87270345015,13.9234391518003 101.872922676737,13.9230350362893 101.872806859857,13.9227352549705</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#CPFOODSKML">
+		<SimpleData name="blok">A42</SimpleData>
+		<SimpleData name="komplek">A</SimpleData>
+		<SimpleData name="divisi">DIV_1</SimpleData>
+		<SimpleData name="bln_tanam">Jun</SimpleData>
+		<SimpleData name="estate">S_S_Aumpai</SimpleData>
+		<SimpleData name="psm">PSM_SS_Aumpai</SimpleData>
+		<SimpleData name="region">Prachin_Buri</SimpleData>
+		<SimpleData name="thn_tanam">2015</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>101.866964307836,13.9186701425914 101.867595337621,13.9175676303212 101.866964198807,13.9171461483545 101.866266995432,13.9174281224171 101.865760328956,13.9172515673442 101.865473005485,13.9174374610576 101.864956323575,13.9172062675635 101.864921882707,13.9174439416564 101.86515934504,13.9177605502258 101.865070094832,13.918099251901 101.865359106328,13.9180502246104 101.865513849706,13.9184773141662 101.865849004537,13.9183821148841 101.866093785389,13.9185343729408 101.866574006859,13.9188389980293 101.866964307836,13.9186701425914</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#CPFOODSKML">
+		<SimpleData name="blok">A43</SimpleData>
+		<SimpleData name="komplek">A</SimpleData>
+		<SimpleData name="divisi">DIV_1</SimpleData>
+		<SimpleData name="bln_tanam">Jun</SimpleData>
+		<SimpleData name="estate">S_S_Aumpai</SimpleData>
+		<SimpleData name="psm">PSM_SS_Aumpai</SimpleData>
+		<SimpleData name="region">Prachin_Buri</SimpleData>
+		<SimpleData name="thn_tanam">2015</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>101.865305752147,13.9190273054928 101.865041164279,13.9187840222173 101.865009767374,13.918510619367 101.864697687893,13.9182040138226 101.864870783559,13.917846074877 101.864577837144,13.9175757469664 101.864656622745,13.9171459110112 101.864363115519,13.9168299605148 101.86439733219,13.9165740375597 101.863879529111,13.9162515969555 101.863555290118,13.9164744252999 101.864729413244,13.9192622263121 101.865305752147,13.9190273054928</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#CPFOODSKML">
+		<SimpleData name="blok">A44</SimpleData>
+		<SimpleData name="komplek">A</SimpleData>
+		<SimpleData name="divisi">DIV_1</SimpleData>
+		<SimpleData name="bln_tanam">Jun</SimpleData>
+		<SimpleData name="estate">S_S_Aumpai</SimpleData>
+		<SimpleData name="psm">PSM_SS_Aumpai</SimpleData>
+		<SimpleData name="region">Prachin_Buri</SimpleData>
+		<SimpleData name="thn_tanam">2015</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>101.866729322768,13.9170394030922 101.865887735601,13.9162188613856 101.865242427446,13.9154051337097 101.865064836348,13.9153980959369 101.865078449606,13.9157447138705 101.864886560753,13.9160937478768 101.86498266919,13.9163116356321 101.865170726408,13.9164098076321 101.864845364533,13.9165413933424 101.865129755695,13.9168757018675 101.865469744193,13.9171728531645 101.865662757264,13.9169150628113 101.866074437779,13.9169649753046 101.866292206329,13.9171996826833 101.866729322768,13.9170394030922</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#CPFOODSKML">
+		<SimpleData name="blok">A45</SimpleData>
+		<SimpleData name="komplek">A</SimpleData>
+		<SimpleData name="divisi">DIV_1</SimpleData>
+		<SimpleData name="bln_tanam">Jun</SimpleData>
+		<SimpleData name="estate">S_S_Aumpai</SimpleData>
+		<SimpleData name="psm">PSM_SS_Aumpai</SimpleData>
+		<SimpleData name="region">Prachin_Buri</SimpleData>
+		<SimpleData name="thn_tanam">2015</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>101.863756410026,13.916116157708 101.862859947297,13.9138726303971 101.861511348512,13.9143630076633 101.862272459258,13.9147191002732 101.862256566284,13.9157048686424 101.863300048181,13.916231029406 101.863756410026,13.916116157708</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#CPFOODSKML">
+		<SimpleData name="blok">A46</SimpleData>
+		<SimpleData name="komplek">A</SimpleData>
+		<SimpleData name="divisi">DIV_1</SimpleData>
+		<SimpleData name="bln_tanam">Jun</SimpleData>
+		<SimpleData name="estate">S_S_Aumpai</SimpleData>
+		<SimpleData name="psm">PSM_SS_Aumpai</SimpleData>
+		<SimpleData name="region">Prachin_Buri</SimpleData>
+		<SimpleData name="thn_tanam">2015</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>101.865024661818,13.9151704248336 101.864605340987,13.9145000494185 101.863392364937,13.9146238129322 101.863855902136,13.915850341862 101.864524397026,13.916271394473 101.865024661818,13.9151704248336</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#CPFOODSKML">
+		<SimpleData name="blok">A47</SimpleData>
+		<SimpleData name="komplek">A</SimpleData>
+		<SimpleData name="divisi">DIV_1</SimpleData>
+		<SimpleData name="bln_tanam">Jun</SimpleData>
+		<SimpleData name="estate">S_S_Aumpai</SimpleData>
+		<SimpleData name="psm">PSM_SS_Aumpai</SimpleData>
+		<SimpleData name="region">Prachin_Buri</SimpleData>
+		<SimpleData name="thn_tanam">2015</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>101.864454649424,13.9144014374728 101.864294854869,13.913563747225 101.863435714965,13.9135920939775 101.863284074062,13.9136266628531 101.863139133109,13.9136991333299 101.862939839298,13.913762544997 101.863307509787,13.9145609296593 101.864454649424,13.9144014374728</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#CPFOODSKML">
+		<SimpleData name="blok">A48</SimpleData>
+		<SimpleData name="komplek">A</SimpleData>
+		<SimpleData name="divisi">DIV_1</SimpleData>
+		<SimpleData name="bln_tanam">Jun</SimpleData>
+		<SimpleData name="estate">S_S_Aumpai</SimpleData>
+		<SimpleData name="psm">PSM_SS_Aumpai</SimpleData>
+		<SimpleData name="region">Prachin_Buri</SimpleData>
+		<SimpleData name="thn_tanam">2015</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>101.862532192866,13.9138259566642 101.863383720968,13.913517957138 101.862351016674,13.9113257252166 101.861245841904,13.9117061952195 101.862532192866,13.9138259566642</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#CPFOODSKML">
+		<SimpleData name="blok">A49</SimpleData>
+		<SimpleData name="komplek">A</SimpleData>
+		<SimpleData name="divisi">DIV_1</SimpleData>
+		<SimpleData name="bln_tanam">Jun</SimpleData>
+		<SimpleData name="estate">S_S_Aumpai</SimpleData>
+		<SimpleData name="psm">PSM_SS_Aumpai</SimpleData>
+		<SimpleData name="region">Prachin_Buri</SimpleData>
+		<SimpleData name="thn_tanam">2015</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>101.862296663817,13.9112260783111 101.861463253334,13.909405257583 101.861155253808,13.9093056106775 101.860430549041,13.9102477268751 101.860195019991,13.9119870183169 101.862296663817,13.9112260783111</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#CPFOODSKML">
+		<SimpleData name="blok">B25</SimpleData>
+		<SimpleData name="komplek">B</SimpleData>
+		<SimpleData name="divisi">DIV_1</SimpleData>
+		<SimpleData name="bln_tanam">Jun</SimpleData>
+		<SimpleData name="estate">S_S_Aumpai</SimpleData>
+		<SimpleData name="psm">PSM_SS_Aumpai</SimpleData>
+		<SimpleData name="region">Prachin_Buri</SimpleData>
+		<SimpleData name="thn_tanam">2015</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>101.857439686599,13.9272635500116 101.85846656979,13.9269124788354 101.857922409467,13.9253940959981 101.857755650658,13.9258066046302 101.857062285085,13.9260348008948 101.857439686599,13.9272635500116</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#CPFOODSKML">
+		<SimpleData name="blok">A50</SimpleData>
+		<SimpleData name="komplek">A</SimpleData>
+		<SimpleData name="divisi">DIV_1</SimpleData>
+		<SimpleData name="bln_tanam">Jun</SimpleData>
+		<SimpleData name="estate">S_S_Aumpai</SimpleData>
+		<SimpleData name="psm">PSM_SS_Aumpai</SimpleData>
+		<SimpleData name="region">Prachin_Buri</SimpleData>
+		<SimpleData name="thn_tanam">2015</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>101.86245122764,13.9138789614174 101.861871960199,13.9128784085652 101.860221925671,13.9135629973588 101.860669541421,13.9145723269905 101.86245122764,13.9138789614174</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+  <Placemark>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#CPFOODSKML">
+		<SimpleData name="blok">A51</SimpleData>
+		<SimpleData name="komplek">A</SimpleData>
+		<SimpleData name="divisi">DIV_1</SimpleData>
+		<SimpleData name="bln_tanam">Jun</SimpleData>
+		<SimpleData name="estate">S_S_Aumpai</SimpleData>
+		<SimpleData name="psm">PSM_SS_Aumpai</SimpleData>
+		<SimpleData name="region">Prachin_Buri</SimpleData>
+		<SimpleData name="thn_tanam">2015</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>101.861792969185,13.9128169711093 101.861187371406,13.9117462040218 101.859853300936,13.9122815875655 101.860186818554,13.9134488992265 101.861792969185,13.9128169711093</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+</Folder>
+</Document></kml>

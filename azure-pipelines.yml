@@ -1,0 +1,39 @@
+# Node.js with React
+# Build a Node.js project that uses React.
+# Add steps that analyze code, save build artifacts, deploy, and more:
+# https://docs.microsoft.com/azure/devops/pipelines/languages/javascript
+
+trigger:
+- main
+
+pool:
+  vmImage: ubuntu-latest
+
+variables:
+- group: 'Ceres Experiment Static Web App'
+
+jobs:
+- deployment: DeployStaticWebsite
+  displayName: 'Deploy'
+  environment: $(vulcan-ceres-env)
+  strategy:
+    runOnce:
+      deploy:
+        steps:
+        - checkout: self
+
+        - task: NodeTool@0
+          inputs:
+            versionSpec: '22.x'
+          displayName: 'Install Node.js'
+
+        - script: npm ci
+          displayName: 'Install dependencies'
+
+        - task: AzureStaticWebApp@0
+          inputs:
+            app_location: './'
+            app_build_command: 'npm run build'
+            output_location: ''            # ✅ Empty for SSR
+            azure_static_web_apps_api_token: '$(ceres-experiment-api-key)'
+            production_branch: 'main'
